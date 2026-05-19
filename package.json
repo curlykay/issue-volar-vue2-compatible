@@ -1,0 +1,29 @@
+{
+  "name": "volar-vue2",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "rsbuild build",
+    "dev": "rsbuild --open",
+    "format": "prettier --write .",
+    "lint": "eslint .",
+    "preview": "rsbuild preview"
+  },
+  "dependencies": {
+    "vue": "2.7.16",
+    "vue-template-compiler": "2.7.16"
+  },
+  "devDependencies": {
+    "@rsbuild/core": "^2.0.6",
+    "@rsbuild/plugin-vue2": "^1.1.1",
+    "@vue/eslint-config-typescript": "^14.7.0",
+    "@vue/language-server": "~3.0.10",
+    "eslint": "^9.39.4",
+    "eslint-plugin-vue": "^9.33.0",
+    "globals": "^17.6.0",
+    "prettier": "^3.8.3",
+    "typescript": "^5.9.3",
+    "typescript-eslint": "^8.59.3"
+  }
+}
